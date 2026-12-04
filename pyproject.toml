@@ -1,6 +1,6 @@
 [project]
 name = "app"
-version = "0.2.11"
+version = "0.2.12"
 description = ""
 authors = [{name = "dash14", email = "dash14.ack@gmail.com"}]
 readme = "README.md"
